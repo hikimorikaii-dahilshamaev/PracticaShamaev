@@ -1,1 +1,1 @@
-Ссылка на Figma: https://clck.ru/3Xrr33
+Ссылка на Figma: https://clck.ru/3Xrr8R
